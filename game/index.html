@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall — Duel of the Five Suits</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<canvas id="motes" aria-hidden="true"></canvas>
+<main id="stage" aria-label="Emberfall card duel">
+  <section id="table"></section>
+  <aside id="log-panel" aria-label="Battle log"></aside>
+  <div id="banner" aria-live="polite"></div>
+  <div id="floaters" aria-hidden="true"></div>
+  <div id="overlay"></div>
+</main>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
